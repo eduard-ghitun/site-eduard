@@ -37,5 +37,15 @@ export const projects = [
     githubUrl: "https://github.com/eduard-ghitun/site-ConstructorEnache",
     previewMode: "screenshot",
     featured: false
+  },
+  {
+    id: "avocat-radoi-pantelimon",
+    previewImage: "/projects/radoi-desktop.png",
+    previewImageTablet: "/projects/radoi-tablet.png",
+    previewImageMobile: "/projects/radoi-mobile.png",
+    liveUrl: "https://avocatradoipantelimon.ro/",
+    githubUrl: "https://github.com/eduard-ghitun/site_Avocat-Radoi-Pantelimon",
+    previewMode: "screenshot",
+    featured: false
   }
 ];

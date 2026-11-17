@@ -261,6 +261,12 @@ export const translations = {
           description:
             "Site de prezentare pentru domeniul construcțiilor. Am realizat paginile care pun în evidență serviciile oferite.",
           technologies: ["React", "Vite", "Tailwind CSS", "Design responsive"]
+        },
+        {
+          title: "Avocat Pantelimon Rădoi",
+          description:
+            "Site de prezentare pentru un cabinet de avocatură, cu servicii juridice, informații despre cabinet și opțiuni clare de contact.",
+          technologies: ["HTML", "CSS", "JavaScript", "UIkit"]
         }
       ]
     },
@@ -583,6 +589,12 @@ export const translations = {
           description:
             "A presentation website for the construction industry. I built the pages that bring the offered services into view.",
           technologies: ["React", "Vite", "Tailwind CSS", "Responsive design"]
+        },
+        {
+          title: "Pantelimon Rădoi Law Office",
+          description:
+            "A presentation website for a law office, with legal services, information about the practice, and clear contact options.",
+          technologies: ["HTML", "CSS", "JavaScript", "UIkit"]
         }
       ]
     },
