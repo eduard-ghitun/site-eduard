@@ -245,6 +245,12 @@ export const translations = {
           technologies: ["React", "Vite", "Tailwind CSS", "Framer Motion"]
         },
         {
+          title: "Kartel GSM",
+          description:
+            "Site de prezentare pentru un service GSM din Botoșani, cu informații despre reparații, diagnosticare și serviciile disponibile.",
+          technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"]
+        },
+        {
           title: "ServiceAuto",
           description:
             "Site de prezentare pentru un service auto. Am realizat varianta responsive și modul de prezentare a serviciilor.",
@@ -571,6 +577,12 @@ export const translations = {
           description:
             "A presentation website for a law firm. I built a professional interface designed to make important information easy to find.",
           technologies: ["React", "Vite", "Tailwind CSS", "Framer Motion"]
+        },
+        {
+          title: "Kartel GSM",
+          description:
+            "A presentation website for a phone repair shop in Botoșani, with information about repairs, diagnostics, and available services.",
+          technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"]
         },
         {
           title: "ServiceAuto",

@@ -9,6 +9,13 @@ export const projects = [
     featured: true
   },
   {
+    id: "kartel-gsm",
+    previewImage: "/projects/kartelgsm-preview.webp",
+    liveUrl: "https://www.servicekartelgsm.ro/",
+    githubUrl: "https://github.com/eduard-ghitun/site-kartelgsm",
+    featured: false
+  },
+  {
     id: "service-auto",
     previewImage: "/projects/serviceauto-desktop.png",
     previewImageTablet: "/projects/serviceauto-tablet.png",
